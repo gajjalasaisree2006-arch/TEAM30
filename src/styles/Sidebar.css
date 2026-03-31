@@ -1,0 +1,94 @@
+.sidebar {
+  background: linear-gradient(180deg, #173148 0%, #0f2436 100%);
+  color: #f4f8fb;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.brand-block h1 {
+  margin: 6px 0 10px;
+  font-size: 1.6rem;
+}
+
+.user-meta,
+.user-submeta {
+  margin: 0;
+  color: rgba(244, 248, 251, 0.8);
+}
+
+.sidebar-progress {
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progress-copy {
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress-track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #f0c96f 0%, #ffd9a1 100%);
+}
+
+.mode-switcher {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.mode-switcher button,
+.logout-btn,
+.nav-item {
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.mode-switcher button {
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f4f8fb;
+}
+
+.mode-switcher .active {
+  background: #f4f8fb;
+  color: #173148;
+}
+
+.sidebar-nav {
+  display: grid;
+  gap: 8px;
+  overflow: auto;
+}
+
+.nav-item {
+  text-align: left;
+  padding: 12px 14px;
+  background: transparent;
+  color: rgba(244, 248, 251, 0.85);
+}
+
+.nav-item.active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.logout-btn {
+  margin-top: auto;
+  padding: 12px 14px;
+  background: #f0c96f;
+  color: #173148;
+  font-weight: 700;
+}

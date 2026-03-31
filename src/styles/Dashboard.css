@@ -1,0 +1,39 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.metric-card {
+  padding: 22px;
+  border-radius: 22px;
+  background: #ffffff;
+  border: 1px solid rgba(23, 49, 72, 0.09);
+  box-shadow: 0 12px 30px rgba(20, 38, 58, 0.06);
+}
+
+.metric-card h3 {
+  margin: 6px 0;
+  font-size: 1.9rem;
+  color: #173148;
+}
+
+.metric-card span {
+  color: #5e7287;
+}
+
+.accent-card {
+  background: linear-gradient(135deg, #173148 0%, #27557d 100%);
+}
+
+.accent-card h3,
+.accent-card span,
+.accent-card .eyebrow {
+  color: #f8fbff;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
